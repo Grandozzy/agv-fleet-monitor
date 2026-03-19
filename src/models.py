@@ -14,8 +14,8 @@ class Robot:
 
 @dataclass
 class RobotResult:
-    Robot
+    robot: Robot
     status: str
-    state: str
-    error: Optional[None]
-    timestamp: datetime = None
+    state: Optional[str] = None
+    error: Optional[str] = None
+    timestamp: Optional[datetime] = None
